@@ -1,0 +1,28 @@
+# Do not upload VM files to normal GitHub repository
+*.ova
+*.vdi
+*.vmdk
+*.ovf
+*.vmx
+*.vbox
+*.iso
+
+# Python/Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+*password*
+*secret*
+*token*
+*.pem
+*.key
+id_rsa
+id_rsa.pub
